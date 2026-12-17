@@ -1,0 +1,5 @@
+Pillow>=10.0.0
+pypdfium2>=4.0.0
+
+Cai dat neu may chua co:
+py -3 -m pip install Pillow pypdfium2
