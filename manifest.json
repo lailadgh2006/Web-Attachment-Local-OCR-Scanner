@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Web Attachment & Local OCR Scanner",
+  "version": "1.6.0",
+  "description": "Quét tệp đính kèm trên trang web, trích xuất văn bản qua OCR cục bộ (127.0.0.1:8765), lọc theo từ khóa tùy chỉnh và xuất báo cáo Excel 2 sheet.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "sidePanel",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*",
+    "http://localhost:8765/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Mở bảng Quét & OCR"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
